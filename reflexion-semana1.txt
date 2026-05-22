@@ -1,0 +1,9 @@
+R/= Yo pienso que las tres cosas se relacionan porque todas necesitan orden,
+responsabilidad y trabajo con otras personas.
+En internet uno debe usar la información de forma responsable, o sea no copiar
+cosas falsas ni dañar a otros usuarios. La participación ciudadana también necesita
+respeto y compartir ideas para ayudar a la comunidad. Y en herramientas como Git
+pasa algo parecido, porque las personas trabajan juntas en un proyecto y tienen
+que organizar bien los cambios para no dañar el trabajo de los demás. Entonces,
+las tres cosas ayudan a que las personas puedan trabajar y comunicarse mejor
+usando la tecnología de manera correcta y organizada.
